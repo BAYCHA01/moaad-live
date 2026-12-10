@@ -193,12 +193,12 @@
     "fallback_network": "levelplay",
     "admob": {
       "enabled": true,
-      "app_id": "ca-app-pub-8091301815786143~4087220015",
-      "banner_id": "ca-app-pub-8091301815786143/7149156769",
-      "interstitial_id": "ca-app-pub-8091301815786143/8600025143",
-      "native_id": "ca-app-pub-8091301815786143/7749977901",
-      "app_open_id": "ca-app-pub-8091301815786143/4522993424",
-      "rewarded_id": "ca-app-pub-8091301815786143/6436896233"
+      "app_id": "ca-app-pub-2939834101765879~7459197234",
+      "banner_id": "ca-app-pub-2939834101765879/1717070915",
+      "interstitial_id": "ca-app-pub-2939834101765879/7267625548",
+      "native_id": "ca-app-pub-2939834101765879/2258841448",
+      "app_open_id": "ca-app-pub-2939834101765879/2459306942",
+      "rewarded_id": "ca-app-pub-2939834101765879/1463413334"
     },
     "max": {
       "enabled": false,
